@@ -1,0 +1,18 @@
+---
+interface Props {
+  id: string;
+  href?: string;
+}
+
+const { id, href } = Astro.props;
+---
+
+{
+  href ? (
+    <a class="source-ref" href={href} rel="noreferrer">
+      {id}
+    </a>
+  ) : (
+    <span class="source-ref">{id}</span>
+  )
+}

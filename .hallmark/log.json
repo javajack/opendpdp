@@ -1,0 +1,25 @@
+{
+  "skill": "hallmark",
+  "projectType": "greenfield documentation product",
+  "decisions": [
+    "Index-First information architecture",
+    "Cobalt technical palette with restrained signal colour",
+    "Native Starlight search, sidebar, table of contents, and dark mode",
+    "No decorative imagery or fake product chrome",
+    "Local Mermaid rendering with strict security mode",
+    "Print and low-width layouts included"
+  ],
+  "preEmitCritique": {
+    "scores": "P5 H5 E4 S5 R5 V5",
+    "hierarchy": "One page title, typography and rule lines carry hierarchy",
+    "restraint": "No gradients, ornamental cards, decorative motion or fake chrome",
+    "accessibility": "Visible focus, semantic components, responsive tables, print fallback"
+  },
+  "finalReview": {
+    "slopTest": "pass",
+    "contrast": "pass; Lighthouse automated accessibility 100",
+    "responsive": "320, 375, 414 and 768 CSS-pixel widths; no document overflow",
+    "themes": "light visually inspected; dark computed paper/ink/title tokens verified",
+    "diagrams": "client rendering inspected; narrow screens use contained horizontal pan"
+  }
+}

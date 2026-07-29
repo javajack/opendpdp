@@ -1,0 +1,8 @@
+---
+interface Props {
+  id: string;
+}
+const { id } = Astro.props;
+---
+
+<a class="control-ref" href={`/legal/dpdp-control-matrix/#${id.toLowerCase()}`}>{id}</a>

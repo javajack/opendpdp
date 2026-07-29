@@ -1,0 +1,16 @@
+---
+interface Props {
+  status: string;
+  asOf: string;
+  owner: string;
+  scope: string;
+}
+const { status, asOf, owner, scope } = Astro.props;
+---
+
+<dl class="spec-sheet">
+  <div><dt>Status</dt><dd>{status}</dd></div>
+  <div><dt>As of</dt><dd>{asOf}</dd></div>
+  <div><dt>Owner</dt><dd>{owner}</dd></div>
+  <div><dt>Scope</dt><dd>{scope}</dd></div>
+</dl>

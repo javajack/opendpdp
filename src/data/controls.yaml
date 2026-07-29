@@ -1,0 +1,323 @@
+- id: CTRL-GOV-001
+  name: Applicability and role registry
+  classification: recommended control supporting DPDP
+  requirement_ids: [LEG-DPDP-001, LEG-DPDP-003]
+  owner_role: Privacy admin
+  capability: Versioned legal-entity, role, product, jurisdiction and obligation assessment with human approval.
+  customer_configuration: Legal entities, India nexus, Data Principal categories, licences, products and processing roles.
+  evidence: Approved applicability assessment and change history.
+
+- id: CTRL-REG-001
+  name: Regulatory change ledger
+  classification: recommended control
+  requirement_ids: [LEG-DPDP-001, LEG-BOARD-001, LEG-BOARD-002, LEG-BOARD-003]
+  owner_role: Legal reviewer
+  capability: Source-linked status ledger with effective dates, confidence, review clocks and impact assessment.
+  customer_configuration: Regulators, sector packs, legal-review owners and review cadence.
+  evidence: Signed legal update and impacted-control diff.
+
+- id: CTRL-PURPOSE-001
+  name: DPDP processing-ground and purpose register
+  classification: DPDP — not yet effective
+  requirement_ids: [LEG-CONSENT-001]
+  owner_role: Data owner
+  capability: Classify a purpose as consent or a specific section 7 use; block free-text invented grounds.
+  customer_configuration: Purpose, data categories, Data Principal category, recipients and legal rationale.
+  evidence: Approved purpose version and reviewer decision.
+
+- id: CTRL-NOTICE-001
+  name: Standalone itemised notice
+  classification: DPDP — not yet effective
+  requirement_ids: [LEG-NOTICE-001]
+  owner_role: Privacy admin
+  capability: Versioned notice binding itemised data, purposes, service/use description and required routes.
+  customer_configuration: Channel, language, purpose and collection context.
+  evidence: Approved notice version, hash and publication record.
+
+- id: CTRL-NOTICE-002
+  name: Notice language and assisted delivery
+  classification: DPDP — not yet effective
+  requirement_ids: [LEG-NOTICE-001]
+  owner_role: Content reviewer
+  capability: Translation workflow, accessibility checks and evidence for web, app, branch, call-centre and paper-assisted delivery.
+  customer_configuration: Supported languages, translators, reviewers and channel templates.
+  evidence: Translation approval and delivery log.
+
+- id: CTRL-CONSENT-001
+  name: Consent capture and proof
+  classification: DPDP — not yet effective
+  requirement_ids: [LEG-CONSENT-001]
+  owner_role: Product system owner
+  capability: Record clear affirmative action against an approved notice/purpose version with tamper-evident receipt.
+  customer_configuration: Channels, identity reference, expiry only where justified, and proof adapters.
+  evidence: Consent receipt with notice hash, actor, time, channel and purpose.
+
+- id: CTRL-CONSENT-002
+  name: Comparable-ease withdrawal
+  classification: DPDP — not yet effective
+  requirement_ids: [LEG-WITHDRAW-001]
+  owner_role: Privacy admin
+  capability: Withdrawal through a route no harder than grant, with immediate receipt and orchestration.
+  customer_configuration: Withdrawal channels, confirmation copy and risk-based authentication.
+  evidence: Withdrawal receipt and latency metric.
+
+- id: CTRL-PROPAGATION-001
+  name: Downstream stop-processing propagation
+  classification: DPDP — not yet effective
+  requirement_ids: [LEG-WITHDRAW-001]
+  owner_role: System owner
+  capability: Idempotent tasks to first-party systems and processors with partial-failure reconciliation.
+  customer_configuration: System endpoints, processor contacts, retry policy and lawful-retention exceptions.
+  evidence: Per-destination acknowledgement, failure and closure log.
+
+- id: CTRL-PROCESSOR-001
+  name: Processor instruction and contract register
+  classification: DPDP — not yet effective
+  requirement_ids: [LEG-DF-001, LEG-SEC-001, LEG-RBI-001]
+  owner_role: Processor manager
+  capability: Bind processing scope, instructions, safeguards, incidents, deletion, audit, subprocessors and exit.
+  customer_configuration: Counterparty, contract clauses, services, data, countries and renewal.
+  evidence: Approved contract mapping and instruction history.
+
+- id: CTRL-DATA-QUALITY-001
+  name: Decision and disclosure data-quality checkpoint
+  classification: DPDP — not yet effective
+  requirement_ids: [LEG-DF-001]
+  owner_role: Data owner
+  capability: Require accuracy/completeness/consistency review before decisions affecting a principal or disclosure.
+  customer_configuration: Critical fields, systems of record, thresholds and correction owners.
+  evidence: Quality result and remediation.
+
+- id: CTRL-SEC-001
+  name: Reasonable security safeguard baseline
+  classification: DPDP — not yet effective
+  requirement_ids: [LEG-SEC-001]
+  owner_role: CISO
+  capability: Map encryption/masking, access, monitoring, continuity, retention, contracts and organisational measures to systems.
+  customer_configuration: System criticality, control owners, evidence sources and compensating controls.
+  evidence: Control attestations, tests and exceptions.
+
+- id: CTRL-AUDIT-001
+  name: Tamper-evident audit and evidence log
+  classification: recommended control supporting DPDP and CERT-In
+  requirement_ids: [LEG-SEC-001, LEG-CERT-001]
+  owner_role: Auditor
+  capability: Append-only tenant-scoped events, hash-chained export manifests and signed evidence packs.
+  customer_configuration: Retention, export approvers and KMS signing key.
+  evidence: Audit events, chain-verification report and export manifest.
+
+- id: CTRL-BREACH-001
+  name: Multi-regime incident clock
+  classification: DPDP — not yet effective; adjacent law in force
+  requirement_ids: [LEG-BREACH-001, LEG-CERT-001, LEG-RBI-001, LEG-SEBI-001]
+  owner_role: Incident commander
+  capability: Separate fact-based clocks and tests for DPDP, CERT-In and sector regimes.
+  customer_configuration: Entity type, incident categories, regulator contacts, time zone and approvers.
+  evidence: Clock log, applicability decisions and submission receipts.
+
+- id: CTRL-BREACH-002
+  name: Data Principal and Board notification pack
+  classification: DPDP — not yet effective
+  requirement_ids: [LEG-BREACH-001]
+  owner_role: DPO
+  capability: Generate reviewed, accessible affected-principal messages and initial/detailed Board reports.
+  customer_configuration: Templates, channels, affected population, extension decision and contact.
+  evidence: Approved content, delivery results and Board submission record.
+
+- id: CTRL-RET-001
+  name: Source-linked retention rules
+  classification: DPDP — not yet effective
+  requirement_ids: [LEG-DF-001, LEG-RET-001]
+  owner_role: Records manager
+  capability: Resolve purpose, law, contract and sector rules by record class without silent precedence.
+  customer_configuration: System, record class, trigger, duration, authority, disposition and owner.
+  evidence: Approved rule and decision trace.
+
+- id: CTRL-HOLD-001
+  name: Legal hold
+  classification: recommended control
+  requirement_ids: [LEG-RET-001]
+  owner_role: Legal reviewer
+  capability: Scope, approve, notify, periodically review and release an exception to disposal.
+  customer_configuration: Matter, authority, custodians, systems, dates and release criteria.
+  evidence: Hold notice, acknowledgements, reviews and release.
+
+- id: CTRL-DELETE-001
+  name: Deletion orchestration and certificate
+  classification: DPDP — not yet effective
+  requirement_ids: [LEG-RET-001]
+  owner_role: System owner
+  capability: Generate per-system tasks, distinguish suppression, deletion and lawful hold, and re-delete after restore.
+  customer_configuration: Adapters, verification query, backup expiry and exception approvers.
+  evidence: Destination acknowledgements and signed deletion certificate.
+
+- id: CTRL-CONTACT-001
+  name: Published privacy contact
+  classification: DPDP — not yet effective
+  requirement_ids: [LEG-DF-001]
+  owner_role: Privacy admin
+  capability: Publish and monitor the responsible contact across notices and service surfaces.
+  customer_configuration: Entity, contact, route, languages, hours and escalation.
+  evidence: Publication snapshot and availability check.
+
+- id: CTRL-RIGHTS-IDENTITY-001
+  name: Proportionate identity assurance
+  classification: DPDP — not yet effective
+  requirement_ids: [LEG-RIGHTS-001, LEG-BOARD-003]
+  owner_role: Support agent
+  capability: Match an existing subject reference with risk-based step-up and an assisted/manual route.
+  customer_configuration: Assurance levels, accepted factors, failure thresholds and override approval.
+  evidence: Method and outcome without storing unnecessary identity material.
+
+- id: CTRL-RIGHTS-001
+  name: Data Principal rights case
+  classification: DPDP — not yet effective
+  requirement_ids: [LEG-RIGHTS-001]
+  owner_role: DPO
+  capability: Intake, verify, clarify, route, fulfil, partially fulfil or refuse with source-linked reason and secure delivery.
+  customer_configuration: Entity, request types, systems, teams, clocks and exception catalogue.
+  evidence: Case timeline, approvals, response and delivery proof.
+
+- id: CTRL-GRIEVANCE-001
+  name: Grievance redressal
+  classification: DPDP — not yet effective
+  requirement_ids: [LEG-RIGHTS-001]
+  owner_role: Grievance officer
+  capability: Accessible grievance intake, tracking, resolution, escalation and Board-route information.
+  customer_configuration: Published period, teams, severities, channels and escalation.
+  evidence: Acknowledgement, investigation, resolution and elapsed time.
+
+- id: CTRL-NOMINATION-001
+  name: Nomination record and activation
+  classification: DPDP — not yet effective
+  requirement_ids: [LEG-RIGHTS-001]
+  owner_role: Privacy admin
+  capability: Record one or more nominees, instructions and evidence, with a controlled activation review.
+  customer_configuration: Verification, precedence, revocation and activation evidence.
+  evidence: Nomination version, verification and activation decision.
+
+- id: CTRL-CHILD-001
+  name: Child and guardian assurance
+  classification: DPDP — not yet effective
+  requirement_ids: [LEG-CHILD-001]
+  owner_role: Privacy admin
+  capability: Choose proportionate age/relationship assurance and capture verifiable consent without default Aadhaar collection.
+  customer_configuration: Service risk, assurance method, exceptions, retention and reviewer.
+  evidence: Method decision and verification outcome.
+
+- id: CTRL-CHILD-002
+  name: Child processing policy enforcement
+  classification: DPDP — not yet effective
+  requirement_ids: [LEG-CHILD-001]
+  owner_role: Product owner
+  capability: Block detrimental processing, tracking, behavioural monitoring and targeted advertising unless a documented exception applies.
+  customer_configuration: Features, SDKs, advertising paths, exception and test suite.
+  evidence: Policy decision, configuration and regression test.
+
+- id: CTRL-SDF-001
+  name: Significant Data Fiduciary governance
+  classification: designation-dependent DPDP control
+  requirement_ids: [LEG-SDF-001]
+  owner_role: Board / DPO
+  capability: Track designation, India DPO, independent auditor and periodic governance obligations.
+  customer_configuration: Designation instrument, DPO location, auditor and review cycle.
+  evidence: Appointment, designation source and audit plan.
+
+- id: CTRL-DPIA-001
+  name: Data protection impact assessment
+  classification: designation-dependent DPDP control; recommended more broadly
+  requirement_ids: [LEG-SDF-001]
+  owner_role: DPO
+  capability: Structured assessment of purpose, necessity, risk, safeguards, residual risk and approval.
+  customer_configuration: Trigger thresholds, methodology, reviewers and re-assessment events.
+  evidence: Approved DPIA and remediation plan.
+
+- id: CTRL-ALGO-001
+  name: Algorithmic due-diligence assessment
+  classification: designation-dependent DPDP control
+  requirement_ids: [LEG-SDF-001]
+  owner_role: Model risk owner
+  capability: Inventory algorithms used in processing and evaluate risk to Data Principals.
+  customer_configuration: Models, purpose, data, impact, tests, monitoring and owner.
+  evidence: Risk assessment, test results and remediation.
+
+- id: CTRL-XBRD-001
+  name: Transfer and foreign-access register
+  classification: DPDP — not yet effective
+  requirement_ids: [LEG-XBRD-001]
+  owner_role: Legal reviewer
+  capability: Map destination, recipient, remote support, government access and applicable restrictions.
+  customer_configuration: Countries, vendors, systems, data and sector instruments.
+  evidence: Approved transfer assessment.
+
+- id: CTRL-XBRD-002
+  name: Residency policy enforcement
+  classification: order- or sector-dependent
+  requirement_ids: [LEG-SDF-001, LEG-XBRD-001]
+  owner_role: Cloud platform owner
+  capability: Enforce storage, backup, key, log and support-access location constraints by workload.
+  customer_configuration: Source instrument, data class, allowed regions and exception process.
+  evidence: Policy-as-code result and deployment inventory.
+
+- id: CTRL-CM-001
+  name: Statutory Consent Manager separation
+  classification: DPDP — not yet effective
+  requirement_ids: [LEG-DPDP-002, LEG-RULE-002]
+  owner_role: Governing body
+  capability: Separate operating entity, tenancy, staff, conflicts, finances and branding from enterprise consent tooling.
+  customer_configuration: Registration status and legal-entity evidence.
+  evidence: Separation attestation and conflict register.
+
+- id: CTRL-CM-002
+  name: Consent Manager registration readiness
+  classification: DPDP — not yet effective
+  requirement_ids: [LEG-DPDP-002, LEG-RULE-002]
+  owner_role: Compliance officer
+  capability: Maintain application, Indian-company, net-worth, governance and fitness evidence.
+  customer_configuration: Entity documents, officers, auditors and renewal/change events.
+  evidence: Board application pack.
+
+- id: CTRL-CM-003
+  name: Consent Manager interoperable platform boundary
+  classification: DPDP — not yet effective; government interface open
+  requirement_ids: [LEG-RULE-002]
+  owner_role: Consent Manager CTO
+  capability: Route consent without reading shared personal-data payload, export records and enforce retention/audit.
+  customer_configuration: Onboarded fiduciaries, signed adapters and standards version.
+  evidence: Interoperability test, payload-confidentiality test and audit export.
+
+- id: CTRL-CERT-001
+  name: CERT-In report and 180-day India log control
+  classification: adjacent India law — in force
+  requirement_ids: [LEG-CERT-001]
+  owner_role: CISO
+  capability: Six-hour clock, approved reporter, secure submission evidence, time-source verification and India-located ICT logs.
+  customer_configuration: Entity scope, incident taxonomy, time source, log sources and India storage.
+  evidence: Incident applicability decision, report receipt, NTP evidence and log-retention test.
+
+- id: CTRL-VENDOR-001
+  name: Vendor and subprocessor assurance
+  classification: recommended control; sector requirements may bind
+  requirement_ids: [LEG-RBI-001]
+  owner_role: Processor manager
+  capability: Due diligence, materiality, concentration, subcontracting, audit and ongoing monitoring.
+  customer_configuration: Vendor tier, service, systems, locations, risk cycle and owner.
+  evidence: Assessment, approval, findings and monitoring history.
+
+- id: CTRL-EXIT-001
+  name: Processor and platform exit
+  classification: contractual; sector requirements may bind
+  requirement_ids: [LEG-RBI-001]
+  owner_role: Vendor owner
+  capability: Export, transfer, deletion, continuity, key revocation and independent assurance workflow.
+  customer_configuration: Format, destination, clock, hold exceptions and sign-off.
+  evidence: Export manifest, cutover record and deletion assurance.
+
+- id: CTRL-SECTOR-SEBI-001
+  name: SEBI CSCRF entity profile
+  classification: sector regulation
+  requirement_ids: [LEG-SEBI-001]
+  owner_role: CISO
+  capability: Apply the correct CSCRF category, implementation schedule, controls, audit and reporting overlays.
+  customer_configuration: SEBI registration, entity class, market infrastructure dependencies and circular versions.
+  evidence: Approved profile and framework evidence map.

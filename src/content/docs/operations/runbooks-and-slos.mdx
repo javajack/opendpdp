@@ -1,0 +1,93 @@
+---
+title: Runbooks and SLOs
+description: Service ownership, alert response, degraded modes, maintenance and operational objectives.
+status: reviewed
+content_type: runbook
+as_of: 2026-07-29
+last_verified: 2026-07-29
+owners:
+  - Site reliability lead
+reviewers: []
+source_ids:
+  - SRC-CERTIN-DIRECTIONS-2022
+control_ids:
+  - CTRL-SEC-001
+  - CTRL-AUDIT-001
+  - CTRL-BREACH-001
+tags:
+  - runbooks
+  - slo
+  - operations
+---
+
+Operational objectives cover service reliability and privacy workflow integrity. A fast API that
+silently drops a withdrawal task is unavailable for its purpose.
+
+## Service indicators
+
+| Service            | Indicator                                          | Standard target                            |
+| ------------------ | -------------------------------------------------- | ------------------------------------------ |
+| public consent API | valid requests successfully durably recorded       | 99.95% monthly                             |
+| Principal portal   | successful authenticated page/actions              | 99.9% monthly                              |
+| admin console      | successful non-destructive operations              | 99.9% monthly                              |
+| job delivery       | due instructions durably attempted                 | 99.9% within 5 min                         |
+| webhook            | accepted events delivered or visibly dead-lettered | 99.9% within configured window             |
+| audit              | successful domain mutations with audit event       | 100%; fail mutation if audit cannot commit |
+| evidence export    | approved pack completed                            | 99% within 4 h                             |
+
+Customer connector/source availability is measured separately from control plane. Planned
+maintenance and exclusions are explicit and cannot erase statutory workflow impact.
+
+## Alert priorities
+
+- **P0:** cross-tenant exposure, active mass exfiltration, audit integrity failure, total public
+  outage during active statutory clock.
+- **P1:** consent/withdrawal/rights/incident writes failing, connector fleet compromise, key service
+  failure, data loss.
+- **P2:** partial connector/provider failure, evidence/export delay, capacity risk.
+- **P3:** stale non-critical integration, documentation or cosmetic issue.
+
+P0/P1 pages 24×7 for supported tiers. Alerts include runbook, safe first action, tenant impact,
+correlation and current clocks but no raw PII.
+
+## Common runbook shape
+
+1. declare incident and commander; preserve first awareness;
+2. confirm alert and affected control/service;
+3. contain safely without deleting evidence;
+4. identify tenants/entities/data/workflows;
+5. start DPDP/CERT-In/sector/contract assessments independently;
+6. communicate factual status;
+7. recover and reconcile queued/ambiguous work;
+8. verify audit, data and tombstones;
+9. close with two-person review and post-incident actions.
+
+## Degraded modes
+
+| Dependency failure   | Safe behavior                                                                |
+| -------------------- | ---------------------------------------------------------------------------- |
+| IdP                  | break glass for authorised staff; public existing sessions policy; no bypass |
+| queue                | accept only if command/outbox commits; workers recover in order              |
+| customer agent       | queue bounded tasks, show stale, manual fallback                             |
+| messaging provider   | alternate approved channel; no sensitive email/SMS body                      |
+| KMS                  | fail protected read/write; use tested recovery, never plaintext              |
+| regulator portal     | record attempts and use approved manual route                                |
+| legal config service | pin last approved version; show staleness                                    |
+
+## Maintenance
+
+Published window, customer notice by tier, backup/preflight, migration compatibility, rollback
+decision, smoke tests including tenant isolation/receipt/audit, and post-change evidence. Emergency
+changes require incident link and retrospective review.
+
+## Capacity and error budgets
+
+Capacity alerts at sustained 60/75/85% for database connections/storage, queue age, worker
+concurrency, object requests and KMS limits. Error-budget burn gates feature releases. Security or
+audit-integrity risk overrides availability optimisation.
+
+## Operational reviews
+
+Daily active clocks/dead letters; weekly reliability/support access; monthly SLO, capacity,
+restore sample and dependency risk; quarterly full restore, region/dependency exercise, incident
+tabletop and runbook contact validation.

@@ -1,0 +1,13 @@
+---
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const withBase = (path: string) => `${base}${path}`;
+---
+
+<footer class="site-footer">
+  <span>OpenDPDP · implementation research, not legal advice or certification.</span>
+  <nav aria-label="Project links">
+    <a href={withBase('/reference/source-register/')}>Sources</a>
+    <a href={withBase('/reference/open-questions-and-change-log/')}>Open questions</a>
+    <a href={withBase('/open-source/licensing-governance-and-community/')}>Governance</a>
+  </nav>
+</footer>

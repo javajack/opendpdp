@@ -1,0 +1,27 @@
+tenant:
+  id: tnt_synthetic_fintech
+  name: Synthetic Nadi Finance
+  real_personal_data: false
+  time_zone: Asia/Kolkata
+  deployment_profile: customer-vpc
+  legal_entities:
+    - id: ent_synthetic_nbfc
+      registered_name: Synthetic Nadi Finance Private Limited
+      roles: [data-fiduciary, data-processor]
+      sector_profile: banking-fintech-payments
+  purposes:
+    - id: PUR-DEMO-SERVICE
+      processing_route: consent
+      data_categories: [synthetic-contact, synthetic-preference]
+      principal_categories: [synthetic-customer]
+      notice_version: NOT-DEMO-2
+  systems:
+    - id: sys_demo_postgres
+      name: Synthetic customer database
+      connector: postgres-metadata
+    - id: sys_demo_crm
+      name: Synthetic CRM
+      connector: generic-task
+  contacts:
+    privacy: privacy@example.invalid
+    incident: incident@example.invalid

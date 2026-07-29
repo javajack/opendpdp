@@ -1,0 +1,6 @@
+{
+  "version": "1",
+  "name": "OpenDPDP synthetic API",
+  "type": "collection",
+  "ignore": ["node_modules", ".git"]
+}

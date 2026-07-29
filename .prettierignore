@@ -1,0 +1,7 @@
+dist/
+node_modules/
+package-lock.json
+public/generated/
+src/content/docs/reference/generated-controls.mdx
+src/content/docs/reference/generated-sources.mdx
+deploy/helm/**/templates/

@@ -1,0 +1,23 @@
+---
+const labels = {
+  binding: 'DPDP — binding',
+  'in-force': 'DPDP — in force',
+  'not-effective': 'DPDP — not yet effective',
+  sector: 'Sector regulation',
+  contractual: 'Contractual',
+  recommended: 'Recommended control',
+  design: 'Design choice',
+  assumption: 'Assumption',
+  open: 'Open legal question',
+} as const;
+
+type Kind = keyof typeof labels;
+interface Props {
+  kind: Kind;
+  label?: string;
+}
+
+const { kind, label } = Astro.props;
+---
+
+<span class="legal-status" data-kind={kind}>{label ?? labels[kind]}</span>

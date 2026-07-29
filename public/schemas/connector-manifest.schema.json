@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://opendpdp.org/schemas/connector-manifest.schema.json",
+  "title": "OpenDPDP connector capability manifest",
+  "type": "object",
+  "required": ["id", "version", "publisher", "capabilities", "pii_budget", "network", "signature"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9.-]+$" },
+    "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "publisher": { "type": "string" },
+    "capabilities": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": ["discover_metadata", "find_subject", "correct", "suppress", "delete", "export"]
+      }
+    },
+    "pii_budget": {
+      "type": "object",
+      "required": ["control_plane_fields", "raw_values_allowed"],
+      "properties": {
+        "control_plane_fields": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "raw_values_allowed": { "type": "boolean", "const": false },
+        "maximum_response_bytes": { "type": "integer", "minimum": 1 }
+      },
+      "additionalProperties": false
+    },
+    "network": {
+      "type": "object",
+      "required": ["allowed_hosts"],
+      "properties": {
+        "allowed_hosts": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "inbound_required": { "type": "boolean", "default": false }
+      }
+    },
+    "signature": {
+      "type": "object",
+      "required": ["algorithm", "digest"],
+      "properties": {
+        "algorithm": { "enum": ["cosign", "minisign"] },
+        "digest": { "type": "string" }
+      }
+    }
+  },
+  "additionalProperties": false
+}

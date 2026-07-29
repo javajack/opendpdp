@@ -1,0 +1,14 @@
+.git
+.github
+.astro
+.hallmark
+dist
+node_modules
+tests
+docs
+examples
+deploy/helm
+deploy/kubernetes
+deploy/terraform
+*.md
+sbom*.json

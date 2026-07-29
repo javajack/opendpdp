@@ -1,0 +1,93 @@
+---
+title: Make India privacy operations executable
+description: An implementation-oriented map of India’s DPDP framework, product controls, architecture and sector adoption.
+status: reviewed
+content_type: reference
+as_of: 2026-07-29
+last_verified: 2026-07-29
+owners:
+  - OpenDPDP maintainers
+reviewers: []
+source_ids:
+  - SRC-DPDP-ACT-2023
+  - SRC-DPDP-COMMENCEMENT-2025
+  - SRC-DPDP-RULES-2025
+control_ids:
+  - CTRL-GOV-001
+  - CTRL-REG-001
+tags:
+  - start
+  - index
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+import LegalStatus from '../../components/LegalStatus.astro';
+import SpecSheet from '../../components/SpecSheet.astro';
+
+OpenDPDP is a research corpus and implementation specification for organisations preparing for
+India’s Digital Personal Data Protection framework. It translates primary-source law into product
+controls, evidence, workflows, APIs, connector behavior and deployment choices.
+
+<SpecSheet
+  status="Research and product specification · reviewed"
+  asOf="29 July 2026"
+  owner="OpenDPDP maintainers"
+  scope="India-first; enterprise and SME"
+/>
+
+<LegalStatus kind="in-force" label="Foundational provisions in force" />
+<LegalStatus kind="not-effective" label="Main duties start 13 May 2027" />
+<LegalStatus kind="recommended" label="Readiness work now" />
+
+Software cannot certify a customer as legally compliant. The customer remains accountable for its
+processing, configuration, organisational measures and legal decisions.
+
+## Choose your route
+
+<CardGrid>
+  <Card title="Executive and board">
+    Start with [current deadlines](/executive/current-status-and-deadlines/) and [product
+    boundaries](/executive/product-boundaries/).
+  </Card>
+  <Card title="Privacy and legal">
+    Use the [current-status ledger](/legal/current-status/), [source method](/legal/source-method/)
+    and [control matrix](/legal/dpdp-control-matrix/).
+  </Card>
+  <Card title="Product and engineering">
+    Read the [module specification](/product/module-specifications/), [system
+    architecture](/architecture/system-context-and-components/) and [API
+    contracts](/architecture/api-and-event-contracts/).
+  </Card>
+  <Card title="CISO and operations">
+    Work from the [threat model](/security/threat-model/), [security
+    architecture](/security/security-architecture/) and [breach
+    runbook](/operations/breach-runbook/).
+  </Card>
+  <Card title="Sector owners">
+    Apply the relevant [sector playbook](/sectors/banking-fintech-payments/) without flattening
+    regulator-specific retention, outsourcing and incident duties.
+  </Card>
+  <Card title="Buyers and partners">
+    Review [India segmentation and packaging](/go-to-market/india-segmentation-and-packaging/) and
+    the [pilot design](/go-to-market/pilots-pricing-partners-and-objections/).
+  </Card>
+</CardGrid>
+
+## Three product profiles, deliberately separated
+
+1. **Data Fiduciary Privacy Operations** — the default enterprise profile: inventory, purposes,
+   notices, consent, rights, retention, breach, processors, evidence and sector overlays.
+2. **Data Processor Compliance Plane** — customer instructions, tenant-specific boundaries,
+   subprocessors, incidents, deletion/return and evidence rooms.
+3. **Statutory Consent Manager** — an optional, legally and operationally separate profile. It must
+   never be marketed as registered unless the operating entity has actually obtained Board
+   registration.
+
+## Current signal
+
+The Act’s Board and machinery cohort is in force. The Consent Manager accountability provision and
+Rule 4 are scheduled for **13 November 2026**. Most processing duties and operational Rules are
+scheduled for **13 May 2027**. These dates are controlled by G.S.R. 843(E) and G.S.R. 846(E), not by
+press summaries.
+
+Read [what is verified and what remains open](/executive/current-status-and-deadlines/).

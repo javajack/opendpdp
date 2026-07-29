@@ -1,0 +1,495 @@
+- id: LEG-DPDP-001
+  instrument: Digital Personal Data Protection Act, 2023
+  authority: Parliament of India / Central Government
+  citation: Act 22 of 2023; G.S.R. 843(E)
+  provision: section 1(2), section 2, sections 18–26, 35, 38–43, section 44(1) and 44(3)
+  publication_date: 2025-11-13
+  effective_date: 2025-11-13
+  status: in force
+  affected_entities: Central Government, Data Protection Board, prospective regulated entities where the commenced machinery applies
+  obligation: Foundational definitions, Board and rulemaking/machinery provisions are commenced; this does not commence the main processing duties.
+  product_control_ids: [CTRL-GOV-001, CTRL-REG-001]
+  evidence_artifacts: [legal-status-snapshot, applicability-assessment]
+  source_url: https://www.meity.gov.in/static/uploads/2025/11/c56ceae6c383460ca69577428d36828b.pdf
+  accessed_on: 2026-07-29
+  confidence: high
+  notes: Use the notification's exact section list. Do not describe the entire Act as in force.
+
+- id: LEG-DPDP-002
+  instrument: Digital Personal Data Protection Act, 2023
+  authority: Central Government
+  citation: G.S.R. 843(E), paragraph (b)
+  provision: section 6(9); section 27(1)(d)
+  publication_date: 2025-11-13
+  effective_date: 2026-11-13
+  status: not yet in force
+  affected_entities: Consent Managers, Board
+  obligation: A Consent Manager becomes accountable to the Data Principal and subject to prescribed obligations; the Board can act on breach of Consent Manager registration conditions.
+  product_control_ids: [CTRL-CM-001, CTRL-CM-002]
+  evidence_artifacts: [consent-manager-separation-record, registration-readiness-pack]
+  source_url: https://www.meity.gov.in/static/uploads/2025/11/c56ceae6c383460ca69577428d36828b.pdf
+  accessed_on: 2026-07-29
+  confidence: high
+  notes: One-year commencement cohort.
+
+- id: LEG-DPDP-003
+  instrument: Digital Personal Data Protection Act, 2023
+  authority: Central Government
+  citation: G.S.R. 843(E), paragraph (c)
+  provision: sections 3–5; section 6(1)–(8) and (10); sections 7–17; section 27 except section 27(1)(d); sections 28–34, 36, 37; section 44(2)
+  publication_date: 2025-11-13
+  effective_date: 2027-05-13
+  status: not yet in force
+  affected_entities: Data Fiduciaries, Data Processors through contract, Data Principals, Significant Data Fiduciaries and other covered persons
+  obligation: Main scope, processing, consent, fiduciary duties, rights, children, SDF, enforcement and penalty provisions commence in the eighteen-month cohort.
+  product_control_ids:
+    [CTRL-GOV-001, CTRL-NOTICE-001, CTRL-CONSENT-001, CTRL-RIGHTS-001, CTRL-SEC-001]
+  evidence_artifacts: [readiness-baseline, control-implementation-pack]
+  source_url: https://www.meity.gov.in/static/uploads/2025/11/c56ceae6c383460ca69577428d36828b.pdf
+  accessed_on: 2026-07-29
+  confidence: high
+  notes: Product readiness should precede commencement, but readiness work is not evidence that the duties are already enforceable.
+
+- id: LEG-RULE-001
+  instrument: Digital Personal Data Protection Rules, 2025
+  authority: Ministry of Electronics and Information Technology
+  citation: G.S.R. 846(E), rule 1(2)
+  provision: rules 1, 2 and 17–21
+  publication_date: 2025-11-13
+  effective_date: 2025-11-13
+  status: in force
+  affected_entities: Central Government, Board, candidates and officers connected with Board machinery
+  obligation: Short title, definitions and Board appointment/service/procedure machinery are commenced.
+  product_control_ids: [CTRL-REG-001]
+  evidence_artifacts: [legal-status-snapshot]
+  source_url: https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf
+  accessed_on: 2026-07-29
+  confidence: high
+  notes: These commenced rules do not activate the notice, safeguards, breach or rights rules.
+
+- id: LEG-RULE-002
+  instrument: Digital Personal Data Protection Rules, 2025
+  authority: Ministry of Electronics and Information Technology
+  citation: G.S.R. 846(E), rule 1(3)
+  provision: rule 4 and First Schedule
+  publication_date: 2025-11-13
+  effective_date: 2026-11-13
+  status: not yet in force
+  affected_entities: prospective statutory Consent Managers and the Board
+  obligation: Consent Manager registration and obligations, including company, net-worth, governance, interoperability, record and conflict requirements.
+  product_control_ids: [CTRL-CM-001, CTRL-CM-002, CTRL-CM-003]
+  evidence_artifacts:
+    [registration-readiness-pack, governance-conflict-register, consent-manager-audit-pack]
+  source_url: https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf
+  accessed_on: 2026-07-29
+  confidence: high
+  notes: Registration is an operating-entity status; software alone is not a Consent Manager.
+
+- id: LEG-RULE-003
+  instrument: Digital Personal Data Protection Rules, 2025
+  authority: Ministry of Electronics and Information Technology
+  citation: G.S.R. 846(E), rule 1(4)
+  provision: rules 3, 5–16, 22 and 23; Second, Third and Fourth Schedules
+  publication_date: 2025-11-13
+  effective_date: 2027-05-13
+  status: not yet in force
+  affected_entities: covered Data Fiduciaries, notified classes, Data Principals and relevant intermediaries
+  obligation: Detailed notice, State processing, safeguards, breach, erasure, contact, children, SDF, rights, cross-border, research and call-for-information rules.
+  product_control_ids:
+    [
+      CTRL-NOTICE-001,
+      CTRL-SEC-001,
+      CTRL-BREACH-001,
+      CTRL-RET-001,
+      CTRL-CHILD-001,
+      CTRL-SDF-001,
+      CTRL-XBRD-001,
+    ]
+  evidence_artifacts:
+    [notice-version, security-control-evidence, breach-pack, retention-disposition-pack]
+  source_url: https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf
+  accessed_on: 2026-07-29
+  confidence: high
+  notes: Read together with the seven corrections in G.S.R. 892(E).
+
+- id: LEG-RULE-CORR-001
+  instrument: Corrigendum to the Digital Personal Data Protection Rules, 2025
+  authority: Ministry of Electronics and Information Technology
+  citation: G.S.R. 892(E); Gazette of India Extraordinary No. 806
+  provision: corrections (i)–(v) to G.S.R. 846(E)
+  publication_date: 2025-12-11
+  effective_date: corrects G.S.R. 846(E); no separate commencement clause
+  status: binding corrigendum
+  affected_entities: all readers and implementers of G.S.R. 846(E)
+  obligation: Read the Rules with seven textual corrections, including “Official Gazette”, “Departments”, “given in such order”, “every body”, the Companies Act citation, punctuation and the final clause range “(a) to (g)”.
+  product_control_ids: [CTRL-GOV-001, CTRL-REG-001]
+  evidence_artifacts: [legal-source-diff, legal-status-snapshot]
+  source_url: https://www.meity.gov.in/static/uploads/2025/12/3c7ebbae0e5456f493f486e6845df86b.pdf
+  accessed_on: 2026-07-29
+  confidence: high
+  notes: MeitY's document listing displays 16 December 2025; the Gazette page is dated 11 December 2025 and its digital publication signature is 12 December 2025.
+
+- id: LEG-BOARD-001
+  instrument: Establishment of the Data Protection Board of India
+  authority: Ministry of Electronics and Information Technology
+  citation: G.S.R. 844(E)
+  provision: paragraphs 1 and 2
+  publication_date: 2025-11-13
+  effective_date: 2025-11-13
+  status: in force; operational capacity partly unverified
+  affected_entities: Data Protection Board of India
+  obligation: Establishes the Board and locates its head office in the National Capital Region.
+  product_control_ids: [CTRL-REG-001]
+  evidence_artifacts: [regulator-directory-snapshot]
+  source_url: https://www.meity.gov.in/static/uploads/2025/11/cc217843dc3bcb37b2b05bcc3b4e031f.pdf
+  accessed_on: 2026-07-29
+  confidence: high
+  notes: Establishment does not prove that members are appointed or that a complaint portal is live.
+
+- id: LEG-BOARD-002
+  instrument: DPBI Chairperson and Member recruitment notice
+  authority: Ministry of Electronics and Information Technology
+  citation: F. No. 2(1)/2026-Pers.I
+  provision: paragraphs 1–5
+  publication_date: 2026-05-06
+  effective_date: not applicable
+  status: recruitment notice
+  affected_entities: prospective Board appointees
+  obligation: Applications were invited for one Chairperson and four Members.
+  product_control_ids: [CTRL-REG-001]
+  evidence_artifacts: [regulatory-change-record]
+  source_url: https://www.meity.gov.in/static/uploads/2026/05/cd481c027470b420b4cb85fb40a91c53.pdf
+  accessed_on: 2026-07-29
+  confidence: high
+  notes: No appointment notification was located in this research pass; remain open.
+
+- id: LEG-BOARD-003
+  instrument: Aadhaar Good Governance approved use-case list
+  authority: Ministry of Electronics and Information Technology
+  citation: DPBI Digital Office Portal use case dated 20 July 2026
+  provision: listed use case
+  publication_date: 2026-07-20
+  effective_date: approval dated 2026-07-20
+  status: approved use case; portal status uncertain
+  affected_entities: prospective users of the DPBI Digital Office Portal
+  obligation: Permits voluntary Yes/No and/or eKYC authentication for identity assurance at login and complaint filing.
+  product_control_ids: [CTRL-RIGHTS-IDENTITY-001, CTRL-REG-001]
+  evidence_artifacts: [identity-method-decision]
+  source_url: https://swik.meity.gov.in/use-case
+  accessed_on: 2026-07-29
+  confidence: high
+  notes: The approval is not evidence that Aadhaar is mandatory or that the portal is operational.
+
+- id: LEG-NOTICE-001
+  instrument: Digital Personal Data Protection Act, 2023 and Rules, 2025
+  authority: Parliament of India / Ministry of Electronics and Information Technology
+  citation: Act sections 5 and 6; Rules rule 3
+  provision: section 5; section 6(1)–(8), (10); rule 3
+  publication_date: 2025-11-13
+  effective_date: 2027-05-13
+  status: not yet in force
+  affected_entities: Data Fiduciaries relying on consent
+  obligation: Give a standalone, clear notice with itemised personal data and specified purpose, plus routes for withdrawal, rights and Board complaint.
+  product_control_ids: [CTRL-NOTICE-001, CTRL-NOTICE-002]
+  evidence_artifacts: [approved-notice-version, notice-delivery-log]
+  source_url: https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf
+  accessed_on: 2026-07-29
+  confidence: high
+  notes: Notice content and delivery require legal and product review per collection channel.
+
+- id: LEG-CONSENT-001
+  instrument: Digital Personal Data Protection Act, 2023
+  authority: Parliament of India
+  citation: sections 6 and 7
+  provision: section 6; section 7
+  publication_date: 2023-08-11
+  effective_date: 2027-05-13
+  status: not yet in force
+  affected_entities: Data Fiduciaries
+  obligation: Use consent that is free, specific, informed, unconditional and unambiguous with clear affirmative action, or fit processing within a specified legitimate use in section 7.
+  product_control_ids: [CTRL-CONSENT-001, CTRL-PURPOSE-001]
+  evidence_artifacts: [consent-receipt, lawful-ground-assessment]
+  source_url: https://www.meity.gov.in/static/uploads/2024/02/Digital-Personal-Data-Protection-Act-2023.pdf
+  accessed_on: 2026-07-29
+  confidence: high
+  notes: There is no general GDPR-style legitimate-interests basis in the Act.
+
+- id: LEG-WITHDRAW-001
+  instrument: Digital Personal Data Protection Act, 2023
+  authority: Parliament of India
+  citation: section 6(4)–(7)
+  provision: section 6(4)–(7)
+  publication_date: 2023-08-11
+  effective_date: 2027-05-13
+  status: not yet in force
+  affected_entities: Data Fiduciaries, Data Processors through the fiduciary
+  obligation: Permit withdrawal with ease comparable to grant, stop consent-based processing within a reasonable time and cause processors to stop unless law permits or requires continuation.
+  product_control_ids: [CTRL-CONSENT-002, CTRL-PROPAGATION-001]
+  evidence_artifacts: [withdrawal-receipt, downstream-propagation-report]
+  source_url: https://www.meity.gov.in/static/uploads/2024/02/Digital-Personal-Data-Protection-Act-2023.pdf
+  accessed_on: 2026-07-29
+  confidence: high
+  notes: Withdrawal does not automatically erase records retained under another applicable law.
+
+- id: LEG-DF-001
+  instrument: Digital Personal Data Protection Act, 2023
+  authority: Parliament of India
+  citation: section 8
+  provision: section 8(1)–(11)
+  publication_date: 2023-08-11
+  effective_date: 2027-05-13
+  status: not yet in force
+  affected_entities: Data Fiduciaries and their processors
+  obligation: Remain responsible for processing, use processors under valid contract, ensure data quality for decisions/disclosure, safeguards, breach notification, erasure and published contact.
+  product_control_ids:
+    [CTRL-PROCESSOR-001, CTRL-DATA-QUALITY-001, CTRL-SEC-001, CTRL-RET-001, CTRL-CONTACT-001]
+  evidence_artifacts:
+    [processor-contract-record, quality-review, security-control-evidence, erasure-record]
+  source_url: https://www.meity.gov.in/static/uploads/2024/02/Digital-Personal-Data-Protection-Act-2023.pdf
+  accessed_on: 2026-07-29
+  confidence: high
+  notes: A processor has no standalone DPDP role equivalent to a Data Fiduciary; obligations are transmitted by law and contract.
+
+- id: LEG-SEC-001
+  instrument: Digital Personal Data Protection Act, 2023 and Rules, 2025
+  authority: Parliament of India / Ministry of Electronics and Information Technology
+  citation: Act section 8(5); Rules rule 6
+  provision: section 8(5); rule 6
+  publication_date: 2025-11-13
+  effective_date: 2027-05-13
+  status: not yet in force
+  affected_entities: Data Fiduciaries and processors acting for them
+  obligation: Apply reasonable safeguards including protection techniques, access control, visibility, continuity, one-year log/data retention for detection and recovery, contracts, and organisational measures.
+  product_control_ids: [CTRL-SEC-001, CTRL-AUDIT-001, CTRL-PROCESSOR-001]
+  evidence_artifacts:
+    [security-baseline, access-review, log-retention-config, processor-security-clause]
+  source_url: https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf
+  accessed_on: 2026-07-29
+  confidence: high
+  notes: Rule 6's one-year requirement must be reconciled with minimisation, CERT-In and sector retention.
+
+- id: LEG-BREACH-001
+  instrument: Digital Personal Data Protection Act, 2023 and Rules, 2025
+  authority: Parliament of India / Ministry of Electronics and Information Technology
+  citation: Act section 8(6); Rules rule 7
+  provision: section 8(6); rule 7
+  publication_date: 2025-11-13
+  effective_date: 2027-05-13
+  status: not yet in force
+  affected_entities: Data Fiduciaries
+  obligation: Notify each affected Data Principal without delay and notify the Board without delay, followed by detailed information within 72 hours unless the Board allows longer.
+  product_control_ids: [CTRL-BREACH-001, CTRL-BREACH-002]
+  evidence_artifacts:
+    [breach-assessment, principal-notice-log, board-initial-report, board-72-hour-report]
+  source_url: https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf
+  accessed_on: 2026-07-29
+  confidence: high
+  notes: CERT-In may impose a separate six-hour clock for reportable cyber incidents.
+
+- id: LEG-RET-001
+  instrument: Digital Personal Data Protection Act, 2023 and Rules, 2025
+  authority: Parliament of India / Ministry of Electronics and Information Technology
+  citation: Act section 8(7)–(8); Rules rule 8 and Third Schedule
+  provision: section 8(7)–(8); rule 8
+  publication_date: 2025-11-13
+  effective_date: 2027-05-13
+  status: not yet in force
+  affected_entities: Data Fiduciaries and processors
+  obligation: Erase when consent is withdrawn or purpose is no longer served unless retention is necessary by law; notified classes have inactivity-triggered timelines and notice before erasure.
+  product_control_ids: [CTRL-RET-001, CTRL-HOLD-001, CTRL-DELETE-001]
+  evidence_artifacts: [retention-decision, legal-hold-record, deletion-certificate]
+  source_url: https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf
+  accessed_on: 2026-07-29
+  confidence: high
+  notes: Backups require expiry, restore-time re-deletion and evidence; they are not a blanket exception.
+
+- id: LEG-RIGHTS-001
+  instrument: Digital Personal Data Protection Act, 2023 and Rules, 2025
+  authority: Parliament of India / Ministry of Electronics and Information Technology
+  citation: Act sections 11–14; Rules rules 13 and 14
+  provision: sections 11–14; rules 13–14
+  publication_date: 2025-11-13
+  effective_date: 2027-05-13
+  status: not yet in force
+  affected_entities: Data Fiduciaries, Data Principals
+  obligation: Support access information, correction/completion/updating, erasure, grievance and nomination through published means and authenticated identity.
+  product_control_ids:
+    [CTRL-RIGHTS-001, CTRL-GRIEVANCE-001, CTRL-NOMINATION-001, CTRL-RIGHTS-IDENTITY-001]
+  evidence_artifacts:
+    [rights-case-file, identity-assurance-record, response-package, grievance-resolution]
+  source_url: https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf
+  accessed_on: 2026-07-29
+  confidence: high
+  notes: The Act does not create a general data-portability right.
+
+- id: LEG-CHILD-001
+  instrument: Digital Personal Data Protection Act, 2023 and Rules, 2025
+  authority: Parliament of India / Ministry of Electronics and Information Technology
+  citation: Act section 9; Rules rules 10–12 and Fourth Schedule
+  provision: section 9; rules 10–12
+  publication_date: 2025-11-13
+  effective_date: 2027-05-13
+  status: not yet in force
+  affected_entities: Data Fiduciaries processing children's data or data of a person with disability with a lawful guardian
+  obligation: Obtain verifiable parental/guardian consent, apply child-harm restrictions, and enforce tracking/behavioural monitoring/targeted advertising prohibitions subject to statutory exceptions.
+  product_control_ids: [CTRL-CHILD-001, CTRL-CHILD-002]
+  evidence_artifacts:
+    [age-assurance-decision, guardian-verification-record, child-processing-policy]
+  source_url: https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf
+  accessed_on: 2026-07-29
+  confidence: high
+  notes: Do not default to collecting Aadhaar; use proportionate age and relationship assurance.
+
+- id: LEG-SDF-001
+  instrument: Digital Personal Data Protection Act, 2023 and Rules, 2025
+  authority: Central Government
+  citation: Act section 10; Rules rule 12
+  provision: section 10; rule 12
+  publication_date: 2025-11-13
+  effective_date: 2027-05-13, subject to designation
+  status: not yet in force; designation-dependent
+  affected_entities: Data Fiduciaries notified as Significant Data Fiduciaries
+  obligation: Appoint an India-based DPO, independent auditor, undertake DPIAs and audits, exercise algorithmic due diligence and comply with notified localisation measures.
+  product_control_ids: [CTRL-SDF-001, CTRL-DPIA-001, CTRL-ALGO-001, CTRL-XBRD-002]
+  evidence_artifacts: [dpo-appointment, dpia, independent-audit, algorithmic-risk-assessment]
+  source_url: https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf
+  accessed_on: 2026-07-29
+  confidence: high
+  notes: No SDF class notification was located as of the cut-off; do not self-label as legally designated.
+
+- id: LEG-XBRD-001
+  instrument: Digital Personal Data Protection Act, 2023 and Rules, 2025
+  authority: Central Government
+  citation: Act section 16; Rules rule 15
+  provision: section 16; rule 15
+  publication_date: 2025-11-13
+  effective_date: 2027-05-13, subject to government requirements
+  status: not yet in force; order-dependent
+  affected_entities: Data Fiduciaries processing data in India or in connection with offering goods or services to Data Principals in India
+  obligation: Respect any notified restriction on transfer and any government requirement concerning availability to a foreign State or its controlled entities.
+  product_control_ids: [CTRL-XBRD-001, CTRL-XBRD-002]
+  evidence_artifacts: [transfer-register, residency-policy-decision]
+  source_url: https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf
+  accessed_on: 2026-07-29
+  confidence: high
+  notes: No general DPDP localisation rule should be invented; sector rules may independently constrain location or access.
+
+- id: LEG-CERT-001
+  instrument: CERT-In Directions under section 70B(6) of the Information Technology Act, 2000
+  authority: CERT-In
+  citation: Directions dated 28 April 2022, paragraphs (i)–(v)
+  provision: incident reporting, time synchronisation and logs
+  publication_date: 2022-04-28
+  effective_date: 2022-06-27, subject to 27 June 2022 extension
+  status: in force
+  affected_entities: service providers, intermediaries, data centres, bodies corporate and government organisations, with specific duties by class
+  obligation: Synchronise clocks, report listed cyber incidents within six hours of noticing or being brought to notice, provide information and keep ICT logs securely in India for 180 days.
+  product_control_ids: [CTRL-CERT-001, CTRL-BREACH-001, CTRL-AUDIT-001]
+  evidence_artifacts: [cert-in-clock, cert-in-report, log-location-and-retention-evidence]
+  source_url: https://www.cert-in.org.in/Directions70B.jsp
+  accessed_on: 2026-07-29
+  confidence: high
+  notes: Apply the official FAQ and extension. A DPDP breach and a CERT-In reportable cyber incident are different tests.
+
+- id: LEG-INTERMEDIARY-001
+  instrument: Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021
+  authority: Ministry of Electronics and Information Technology
+  citation: G.S.R. 139(E), as amended
+  provision: intermediary due diligence and category-specific duties
+  publication_date: 2021-02-25
+  effective_date: 2021-02-25, with provision-specific dates and amendments
+  status: in force as amended; role-specific
+  affected_entities: intermediaries and special categories only where their facts satisfy the Rules
+  obligation: Maintain applicable due diligence, grievance, takedown/preservation and cooperation controls without treating every SaaS or platform as an intermediary.
+  product_control_ids: [CTRL-GOV-001, CTRL-GRIEVANCE-001, CTRL-RET-001]
+  evidence_artifacts: [role-assessment, grievance-route, preservation-decision]
+  source_url: https://www.meity.gov.in/documents/act-and-policies/information-technology-intermediary-guidelines-and-digital-media-ethics-code-rules-2021-it-rules-2021-IjM5QjMtQWa
+  accessed_on: 2026-07-29
+  confidence: medium
+  notes: April 2026 proposed amendments were still draft at the cut-off; review the official consolidated instrument for the customer's category.
+
+- id: LEG-CONSUMER-001
+  instrument: Consumer Protection Act, E-Commerce Rules and CCPA Dark Patterns Guidelines
+  authority: Parliament of India / Department of Consumer Affairs / CCPA
+  citation: Act 35 of 2019; G.S.R. 462(E); CCPA Guidelines dated 30 November 2023
+  provision: unfair trade practices, e-commerce disclosures/grievance and dark-pattern controls
+  publication_date: 2023-11-30
+  effective_date: in force; instrument-specific dates
+  status: binding adjacent consumer framework; activity-specific
+  affected_entities: covered sellers, service providers, platforms, advertisers and e-commerce entities
+  obligation: Prevent unfair/deceptive interface practices and operate the applicable consumer disclosure and grievance controls.
+  product_control_ids: [CTRL-NOTICE-001, CTRL-CONSENT-001, CTRL-GRIEVANCE-001]
+  evidence_artifacts: [journey-review, dark-pattern-audit, consumer-grievance-record]
+  source_url: https://consumeraffairs.nic.in/acts-and-rules/consumer-protection/consumer-protection
+  accessed_on: 2026-07-29
+  confidence: high
+  notes: CCPA separately issued a 5 June 2025 self-audit advisory; scope and legal effect must be labelled as an advisory, not a DPDP duty.
+
+- id: LEG-UIDAI-001
+  instrument: Aadhaar (Authentication and Offline Verification) Regulations, 2021
+  authority: Unique Identification Authority of India
+  citation: No. 2 of 2021, consolidated through 15 December 2025
+  provision: role, lawful-purpose, consent, offline-verification, storage, security and audit requirements
+  publication_date: 2021-11-09
+  effective_date: in force as amended
+  status: binding; role and use-case specific
+  affected_entities: requesting entities, authentication service agencies, offline verification seeking entities and related ecosystem participants
+  obligation: Use Aadhaar authentication/offline verification only within an authorised role and lawful purpose, with applicable consent, security, retention and audit safeguards.
+  product_control_ids: [CTRL-RIGHTS-IDENTITY-001, CTRL-SEC-001, CTRL-RET-001]
+  evidence_artifacts: [identity-method-decision, uidai-role-record, authentication-result-audit]
+  source_url: https://uidai.gov.in/images/The_Aadhaar_Authentication_and_Offline_Verifications_Regulations_2021-_Clean_copy-30122025.pdf
+  accessed_on: 2026-07-29
+  confidence: high
+  notes: Do not make Aadhaar mandatory or retain the number/document merely because the connector supports it.
+
+- id: LEG-EVIDENCE-001
+  instrument: Bharatiya Sakshya Adhiniyam, 2023
+  authority: Parliament of India / Ministry of Law and Justice
+  citation: Act 47 of 2023, sections 61–63
+  provision: electronic and digital records; admissibility of electronic records
+  publication_date: 2023-12-25
+  effective_date: 2024-07-01
+  status: in force
+  affected_entities: parties relying on electronic records in legal proceedings
+  obligation: Preserve the provenance, operation and certificate information needed for electronic-record evidence; assess admissibility with counsel.
+  product_control_ids: [CTRL-AUDIT-001]
+  evidence_artifacts: [export-manifest, signature-verification, system-operation-record]
+  source_url: https://upload.indiacode.nic.in/view-casepdf?id=AC_CEN_5_23_00049_2023-47_1719292804654&type=act
+  accessed_on: 2026-07-29
+  confidence: high
+  notes: Hash chaining supports integrity evidence but does not by itself prove every admissibility condition.
+
+- id: LEG-RBI-001
+  instrument: RBI Outsourcing of Information Technology Services Directions, 2023
+  authority: Reserve Bank of India
+  citation: RBI/2023-24/102
+  provision: applicability; governance; agreements; security; incident; business continuity; exit
+  publication_date: 2023-04-10
+  effective_date: 2023-10-01
+  status: sector regulation; in force
+  affected_entities: RBI regulated entities within the Directions' paragraph 2
+  obligation: Maintain accountability and prescribed governance, due diligence, contracts, monitoring, audit/access, incident, continuity and exit controls for covered IT outsourcing.
+  product_control_ids: [CTRL-VENDOR-001, CTRL-PROCESSOR-001, CTRL-BREACH-001, CTRL-EXIT-001]
+  evidence_artifacts:
+    [outsourcing-register, due-diligence-pack, contract-control-matrix, exit-certificate]
+  source_url: https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12486&Mode=0&fn=14
+  accessed_on: 2026-07-29
+  confidence: high
+  notes: Product configuration must capture the customer's regulated-entity class and materiality determination.
+
+- id: LEG-SEBI-001
+  instrument: SEBI Cybersecurity and Cyber Resilience Framework
+  authority: Securities and Exchange Board of India
+  citation: SEBI/HO/ITD-1/ITD_CSC_EXT/P/CIR/2024/113
+  provision: framework and entity-class implementation schedules
+  publication_date: 2024-08-20
+  effective_date: phased
+  status: sector regulation; in force as clarified
+  affected_entities: SEBI regulated entities within the framework
+  obligation: Apply entity-class cybersecurity governance, asset, protection, detection, response, recovery, audit and reporting controls.
+  product_control_ids: [CTRL-SECTOR-SEBI-001, CTRL-SEC-001, CTRL-BREACH-001]
+  evidence_artifacts: [cscrf-profile, cyber-audit-pack, incident-report-record]
+  source_url: https://www.sebi.gov.in/legal/circulars/aug-2024/cybersecurity-and-cyber-resilience-framework-cscrf-for-sebi-regulated-entities-res-_85964.html
+  accessed_on: 2026-07-29
+  confidence: medium
+  notes: Implementation dates and scope must be resolved with later circulars and the 11 June 2025 FAQ for each entity class.

@@ -1,0 +1,30 @@
+name: Legal or sector research
+description: Propose a primary-source, status or sector update.
+title: '[Research]: '
+labels: ['research']
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Direct official source URL
+    validations:
+      required: true
+  - type: textarea
+    id: proposition
+    attributes:
+      label: Provision, dates, status and proposed change
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Affected controls, pages, configurations and open questions
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety
+      options:
+        - label: I have not included real personal, confidential or privileged data.
+          required: true

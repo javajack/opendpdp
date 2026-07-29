@@ -1,0 +1,63 @@
+@import '@fontsource-variable/ibm-plex-sans';
+@import '@fontsource-variable/space-grotesk';
+
+/* Hallmark · tokens: Cobalt technical · anchor: 257° · locked before components */
+:root {
+  --odp-paper: oklch(98.2% 0.006 255);
+  --odp-paper-raised: oklch(99.2% 0.006 255);
+  --odp-paper-subtle: oklch(95.7% 0.01 255);
+  --odp-ink: oklch(22% 0.028 255);
+  --odp-ink-muted: oklch(47% 0.025 255);
+  --odp-ink-faint: oklch(52% 0.02 255);
+  --odp-line: oklch(87% 0.015 255);
+  --odp-line-strong: oklch(75% 0.025 255);
+  --odp-signal: oklch(49% 0.19 257);
+  --odp-signal-strong: oklch(35% 0.17 257);
+  --odp-signal-soft: oklch(93% 0.035 257);
+  --odp-signal-ink: var(--odp-paper-raised);
+  --odp-positive: oklch(36% 0.1 150);
+  --odp-positive-soft: oklch(94% 0.035 150);
+  --odp-caution: oklch(36% 0.1 78);
+  --odp-caution-soft: oklch(95% 0.045 85);
+  --odp-danger: oklch(38% 0.14 27);
+  --odp-danger-soft: oklch(94% 0.04 27);
+  --odp-open: oklch(37% 0.1 310);
+  --odp-open-soft: oklch(94% 0.03 310);
+  --odp-shadow: 0 1px 2px oklch(22% 0.028 255 / 0.08);
+  --odp-font-display: 'Space Grotesk', 'IBM Plex Sans', 'Noto Sans', system-ui, sans-serif;
+  --odp-font-body: 'IBM Plex Sans', 'Noto Sans', system-ui, sans-serif;
+  --odp-font-mono: 'JetBrains Mono', 'IBM Plex Mono', ui-monospace, monospace;
+  --odp-radius-sm: 0.25rem;
+  --odp-radius-md: 0.5rem;
+  --odp-space-1: 0.25rem;
+  --odp-space-2: 0.5rem;
+  --odp-space-3: 0.75rem;
+  --odp-space-4: 1rem;
+  --odp-space-5: 1.5rem;
+  --odp-space-6: 2rem;
+  --odp-space-7: 3rem;
+  --odp-measure: 74ch;
+}
+
+:root[data-theme='dark'] {
+  --odp-paper: oklch(18% 0.02 255);
+  --odp-paper-raised: oklch(22% 0.025 255);
+  --odp-paper-subtle: oklch(25% 0.027 255);
+  --odp-ink: oklch(93% 0.012 255);
+  --odp-ink-muted: oklch(73% 0.02 255);
+  --odp-ink-faint: oklch(59% 0.02 255);
+  --odp-line: oklch(32% 0.025 255);
+  --odp-line-strong: oklch(45% 0.035 255);
+  --odp-signal: oklch(70% 0.14 255);
+  --odp-signal-strong: oklch(80% 0.11 255);
+  --odp-signal-soft: oklch(29% 0.07 257);
+  --odp-signal-ink: var(--odp-paper);
+  --odp-positive: oklch(75% 0.1 150);
+  --odp-positive-soft: oklch(28% 0.06 150);
+  --odp-caution: oklch(79% 0.12 85);
+  --odp-caution-soft: oklch(30% 0.055 85);
+  --odp-danger: oklch(72% 0.14 27);
+  --odp-danger-soft: oklch(29% 0.07 27);
+  --odp-open: oklch(74% 0.1 310);
+  --odp-open-soft: oklch(29% 0.05 310);
+}

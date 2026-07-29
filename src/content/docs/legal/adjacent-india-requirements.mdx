@@ -1,0 +1,140 @@
+---
+title: Adjacent India requirements
+description: IT/CERT-In, SPDI transition, consumer, Aadhaar, telecom and sector-wide overlays relevant to OpenDPDP.
+status: reviewed
+content_type: law
+as_of: 2026-07-29
+last_verified: 2026-07-29
+owners:
+  - Adjacent law research lead
+reviewers: []
+source_ids:
+  - SRC-IT-ACT-2000
+  - SRC-SPDI-RULES-2011
+  - SRC-CERTIN-DIRECTIONS-2022
+  - SRC-IT-INTERMEDIARY-RULES-2021
+  - SRC-CONSUMER-PROTECTION-2019
+  - SRC-CONSUMER-ECOMMERCE-RULES-2020
+  - SRC-CCPA-DARK-PATTERNS-2023
+  - SRC-CCPA-DARK-PATTERN-SELF-AUDIT-2025
+  - SRC-UIDAI-AUTH-OV-2021
+  - SRC-BHARATIYA-SAKSHYA-2023
+  - SRC-INDIAN-CONTRACT-ACT-1872
+  - SRC-COMPANIES-ACT-2013
+  - SRC-TRAI-TCCCPR-2018
+control_ids:
+  - CTRL-CERT-001
+  - CTRL-BREACH-001
+  - CTRL-SEC-001
+  - CTRL-CONSENT-001
+tags:
+  - adjacent-law
+  - india
+  - cert-in
+---
+
+import LegalStatus from '../../../components/LegalStatus.astro';
+
+DPDP is not the only rule set. OpenDPDP stores each overlay independently, with entity/activity
+scope and conflict review.
+
+## IT Act and SPDI transition
+
+<LegalStatus kind="binding" label="Existing law — provision-specific transition" />
+
+The Information Technology Act, 2000 and the 2011 SPDI Rules remain part of the current analysis.
+DPDP section 44 amends/repeals connected provisions in a phased commencement. Do not assert that
+section 43A/SPDI disappeared merely because the DPDP Act was enacted; verify the specific section
+44 cohort and any later repeal instrument at the time of advice.
+
+Until transition is legally complete for the relevant provision, customers may need controls for
+SPDI privacy policy, consent, purpose, disclosure, transfer and reasonable security. The legal
+configuration supports effective periods so the same record is not double-counted after transition.
+
+## CERT-In
+
+<LegalStatus kind="sector" label="Adjacent India law — in force" />
+
+The 2022 Directions apply to specified broad classes and include:
+
+- time synchronisation to authorised sources;
+- six-hour reporting for listed cyber incidents;
+- information/cooperation duties;
+- secure maintenance of ICT logs for a rolling 180 days within India;
+- additional subscriber/customer information duties for identified provider classes.
+
+Use the official FAQ and extension. A security incident record can have separate `CERT_IN`,
+`DPDP`, sector and contract decisions.
+
+## Consumer and dark patterns
+
+The Consumer Protection Act/e-commerce framework and CCPA Dark Patterns Guidelines affect consumer
+interfaces. Consent and withdrawal designs prohibit disguised advertisements, false urgency,
+basket sneaking, confirmshaming, forced action, subscription traps, interface interference,
+drip-pricing and other notified practices where applicable. The product review records screenshots,
+journey steps and remediation, not only text approval.
+
+<LegalStatus kind="recommended" label="Regulatory advisory" />
+The CCPA’s 5 June 2025 advisory asked e-commerce platforms to self-audit within three months and
+remediate dark patterns. Store it as an advisory overlay with its own scope/evidence; do not convert
+it into a universal DPDP duty or a software-issued “dark-pattern-free” certification.
+
+## Intermediaries and online platforms
+
+<LegalStatus kind="sector" label="Role-specific adjacent law" />
+The IT Intermediary Rules apply only after a legal role/category assessment. Configure relevant
+grievance, due-diligence, preservation, disclosure and cooperation tasks separately from DPDP. April
+2026 proposed amendments located in this pass remain labelled draft. Never infer that every SaaS
+product, marketplace or customer forum is an intermediary.
+
+## Aadhaar and identity
+
+The Aadhaar Act and UIDAI regulations govern authentication/offline verification roles, consent,
+purpose, storage, security and audit. OpenDPDP supports pluggable identity assurance and stores a
+provider token/outcome rather than Aadhaar numbers or XML by default. Voluntary DPBI portal
+approval is not a universal basis for private customer use.
+
+DigiLocker, eSign, KYC and Account Aggregator artefacts each have their own programme and legal
+contracts. They can supply evidence or consent instructions through an adapter but are not
+collapsed into DPDP consent.
+
+## Telecom commercial communication
+
+The consolidated TCCCPR framework governs senders, headers/templates, customer preferences,
+consents, DLT and complaints for commercial communication. A DPDP marketing consent does not by
+itself satisfy TCCCPR registration/template/preference requirements. Maintain linked but distinct
+receipts and suppression outcomes.
+
+## Evidence, employment and public-sector context
+
+The Bharatiya Sakshya Adhiniyam’s electronic-record provisions require more than a hash: preserve
+source, system-operation, custody and certificate inputs and obtain case-specific counsel on
+admissibility. Contract terms can allocate processor performance but cannot contract out of a
+Fiduciary’s statutory accountability. Companies Act, tax, labour, limitation, employment,
+public-record and litigation rules may require record-class retention; record the exact provision
+and trigger instead of applying a generic “corporate” hold. RTI/public authority and State
+processing need a separate role/exemption analysis.
+
+## National security and critical infrastructure
+
+NCIIPC and sector critical-infrastructure controls apply only to notified protected systems and
+covered organisations. The product can enable the pack after recording the notification and
+authority; it cannot self-designate a system as legally protected.
+
+## Competition and lock-in
+
+Avoid using consent/identity metadata to create an unrelated market profile, discriminatory access
+or a closed transfer gate. Export source, control, consent and case records in documented formats;
+support customer-controlled keys and connector portability; publish deprecation and migration
+periods.
+
+## Conflict matrix
+
+| Topic          | DPDP                                          | Adjacent/sector                                  | Resolution behavior                              |
+| -------------- | --------------------------------------------- | ------------------------------------------------ | ------------------------------------------------ |
+| incident clock | without delay + 72-hour Board detail (future) | CERT-In six hours; sector clocks                 | run every applicable clock                       |
+| logs           | Rule 6 one year for stated purpose (future)   | CERT-In 180 days in India; sector rules          | purpose-tagged rule per log class                |
+| erasure        | purpose/withdrawal subject to law             | KYC, transaction, claims, trial, tax, litigation | restrict use; retain only scoped record          |
+| marketing      | consent/s7 analysis                           | TCCCPR and consumer rules                        | require both applicable control sets             |
+| identity       | authenticated rights route                    | Aadhaar/UIDAI, KYC, programme terms              | least-intrusive lawful method                    |
+| localisation   | notified/order-dependent                      | activity/entity-specific sector rules            | most restrictive applicable rule, with rationale |

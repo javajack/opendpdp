@@ -1,0 +1,80 @@
+---
+title: Open questions and change log
+description: Unverified legal/technical dependencies, research owners, review triggers and dated changes.
+status: reviewed
+content_type: reference
+as_of: 2026-07-29
+last_verified: 2026-07-29
+owners:
+  - Research programme lead
+reviewers: []
+source_ids:
+  - SRC-DPDP-RULES-CORRIGENDUM-2025
+  - SRC-DPBI-RECRUITMENT-2026
+  - SRC-DPBI-AADHAAR-USECASE-2026
+control_ids:
+  - CTRL-REG-001
+  - CTRL-CM-002
+  - CTRL-XBRD-001
+tags:
+  - open-questions
+  - changelog
+---
+
+Open means no production default is invented. The owner captures a primary source, assesses impact
+and moves the question through legal/technical review.
+
+## Highest-priority legal questions
+
+| ID     | Question                                                  | Current evidence               | Product posture                            | Review trigger                     |
+| ------ | --------------------------------------------------------- | ------------------------------ | ------------------------------------------ | ---------------------------------- |
+| OQ-001 | Is an official consolidated Rules text published?         | G.S.R. 846(E) + G.S.R. 892(E)  | apply the seven captured corrections       | MeitY/Gazette consolidated text    |
+| OQ-002 | Have DPBI Chairperson/Members been appointed?             | 6 May recruitment only         | establishment yes; operational status open | appointment notification           |
+| OQ-003 | Is DPBI Digital Office Portal live and documented?        | voluntary Aadhaar use approved | no API/availability claim                  | official launch/manual             |
+| OQ-004 | What CM standards/assurance/application interfaces exist? | Rule 4/First Schedule only     | adapter placeholder, readiness only        | Board publication                  |
+| OQ-005 | Have any CM registrations issued?                         | none located                   | no registered claim                        | Board register                     |
+| OQ-006 | Which entities/classes are SDFs?                          | no notification located        | candidate only                             | Central Government notification    |
+| OQ-007 | Restricted countries / Rule 15 orders?                    | none located                   | empty signed policy                        | Gazette/order                      |
+| OQ-008 | Rule 13(4) specified data/localisation?                   | none located                   | inactive policy                            | committee/Government specification |
+| OQ-009 | Startup/class exemptions?                                 | statutory power only           | no automatic exemption                     | section 17 notification            |
+| OQ-010 | Section 43A/SPDI transition detail?                       | phased section 44              | provision-specific legal review            | commencement/amendment source      |
+
+## Sector research backlog
+
+- consolidate RBI activity-specific payment, KYC, digital lending, AA and incident instruments for
+  the pilot entity;
+- map SEBI later CSCRF implementation circulars by RE category;
+- verify current IRDAI master circular/consolidation and entity categories;
+- obtain central/state healthcare record, clinical trial, pharmacovigilance and device sources;
+- map labour/tax/benefit record sources by state/entity;
+- verify education board/university/state record and child-safety rules;
+- identify actual NCIIPC/protected-system scope for a design partner.
+
+## Technical dependencies
+
+- confirm customer/regulator APIs from current docs; never infer proprietary fields;
+- formalise connector capability manifest and sandbox choice;
+- decide supported Kubernetes/PostgreSQL/object/KMS matrix after prototypes;
+- benchmark subject HMAC/re-identification and consent scale assumptions;
+- select signed legal configuration format and offline revocation model;
+- validate Mermaid client-side rendering under strict CSP and print fallback.
+
+## Dated change log
+
+### 29 July 2026
+
+- created verified commencement cohorts from G.S.R. 843(E) and Rule 1 of G.S.R. 846(E);
+- captured G.S.R. 892(E) and incorporated all seven published Rules corrections;
+- recorded Board establishment, May recruitment and July Aadhaar use-case approval separately;
+- created initial legal status, source and control data;
+- specified product profiles, sectors, UX, architecture, APIs, connectors, security, operations,
+  open-source strategy, GTM and MVP;
+- pinned Astro 7.1.6, Starlight 0.41.5, local Mermaid integration and validated schemas;
+- selected Apache-2.0/DCO recommendation;
+- retained official consolidation, Board operations and sector consolidation as explicit backlog.
+
+## Change approval
+
+Every entry records requester, source IDs, old/new status or interpretation, affected control/page/
+template/API, customer migration, legal reviewer, activation date and release. Corrections do not
+erase prior research; the change log explains them.

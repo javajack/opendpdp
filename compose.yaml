@@ -1,0 +1,17 @@
+services:
+  docs:
+    build:
+      context: .
+    image: opendpdp/docs:local
+    read_only: true
+    ports:
+      - '127.0.0.1:8080:8080'
+    tmpfs:
+      - /tmp:size=16m,noexec,nosuid
+      - /var/cache/nginx:size=16m,noexec,nosuid
+      - /var/run:size=4m,noexec,nosuid
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped

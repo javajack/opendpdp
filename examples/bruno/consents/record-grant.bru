@@ -1,0 +1,35 @@
+meta {
+  name: Record synthetic consent grant
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/consents
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+headers {
+  Idempotency-Key: synthetic-idempotency-000001
+  X-Correlation-ID: cor-synthetic-000001
+}
+
+body:json {
+  {
+    "principal_ref": "subj_H7K4Q2",
+    "purpose_version_id": "pur_demo_v3",
+    "notice_version_id": "not_demo_v5",
+    "action": "grant",
+    "channel": "web",
+    "occurred_at": "2026-07-29T09:31:22+05:30",
+    "proof": {
+      "method": "authenticated_session",
+      "reference": "proof_synthetic"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+name: Bug report
+description: Report a reproducible documentation, schema or implementation-spec defect.
+title: '[Bug]: '
+labels: ['bug']
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Synthetic reproduction and expected result
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Commit or release
+    validations:
+      required: true
+  - type: checkboxes
+    id: security
+    attributes:
+      label: Safety
+      options:
+        - label: This is not a security vulnerability; I will use the private route for security.
+          required: true
+        - label: I have not included real personal data or secrets.
+          required: true

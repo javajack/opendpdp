@@ -1,0 +1,19 @@
+---
+interface Props {
+  lastVerified: string;
+  reviewAfterDays?: number;
+}
+
+const { lastVerified, reviewAfterDays = 90 } = Astro.props;
+const ageDays = Math.floor((Date.now() - new Date(lastVerified).getTime()) / 86_400_000);
+const stale = ageDays > reviewAfterDays;
+---
+
+{
+  stale && (
+    <aside class="stale-notice" role="status">
+      <strong>Legal verification is stale.</strong> Last checked {lastVerified}; revalidate primary
+      sources before relying on this page.
+    </aside>
+  )
+}

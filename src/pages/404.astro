@@ -1,0 +1,97 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const withBase = (path: string) => `${base}${path}`;
+---
+
+<StarlightPage
+  hasSidebar={false}
+  frontmatter={{
+    title: 'Page not found',
+    description: 'The requested OpenDPDP documentation page could not be found.',
+    status: 'reviewed',
+    content_type: 'reference',
+    as_of: '2026-07-29',
+    last_verified: '2026-07-29',
+    owners: ['Documentation maintainers'],
+    reviewers: [],
+    source_ids: [],
+    control_ids: [],
+    tags: ['navigation'],
+    template: 'splash',
+    editUrl: false,
+  }}
+>
+  <main class="not-found">
+    <p class="eyebrow">404 · ROUTE NOT FOUND</p>
+    <h1>That page is not in the evidence set.</h1>
+    <p>
+      It may have moved, or the link may contain a typing error. Return to the implementation
+      research or use the source and control indexes to find the underlying material.
+    </p>
+    <nav aria-label="Recovery links">
+      <a class="primary" href={withBase('/')}>Start at OpenDPDP</a>
+      <a href={withBase('/reference/source-register/')}>Source register</a>
+      <a href={withBase('/legal/dpdp-control-matrix/')}>Control matrix</a>
+    </nav>
+  </main>
+</StarlightPage>
+
+<style>
+  .not-found {
+    width: min(100% - var(--odp-space-6), 52rem);
+    margin: var(--odp-space-7) auto 0;
+  }
+
+  .eyebrow {
+    color: var(--sl-color-accent-high);
+    font-family: var(--sl-font-mono);
+    font-size: var(--sl-text-xs);
+    font-weight: 700;
+    letter-spacing: 0.12em;
+  }
+
+  h1 {
+    max-width: 16ch;
+    font-size: clamp(2.5rem, 8vw, 5.5rem);
+    line-height: 0.95;
+    letter-spacing: -0.055em;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  p:not(.eyebrow) {
+    max-width: 60ch;
+    color: var(--sl-color-gray-2);
+    font-size: var(--sl-text-lg);
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--odp-space-3);
+    margin-top: var(--odp-space-6);
+  }
+
+  nav a {
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: var(--odp-radius-sm);
+    padding: var(--odp-space-3) var(--odp-space-4);
+    color: var(--sl-color-white);
+    font-weight: 650;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  nav a.primary {
+    border-color: var(--sl-color-accent);
+    background: var(--sl-color-accent);
+    color: var(--odp-signal-ink);
+  }
+
+  nav a:hover,
+  nav a:focus-visible {
+    border-color: var(--sl-color-accent-high);
+  }
+</style>
